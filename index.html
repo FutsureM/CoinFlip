@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CoinFlip - Rebirth</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="game-container">
+        <h1>CoinFlip 🎰</h1>
+        
+        <p class="points-display">
+            💰 Puntos: <span id="points">100</span>
+        </p>
+
+        <div class="input-group">
+            <label for="bet-amount">Apostar:</label>
+            <input type="number" id="bet-amount" value="10" min="1">
+        </div>
+
+        <button id="play-button" class="play-button">
+            🎲 JUGAR
+        </button>
+
+        <p id="message" class="message"></p>
+        
+        <div class="rebirth-container">
+            <button id="rebirth-button" class="rebirth-button" disabled>
+                ✨ REBIRTH
+            </button>
+            <p class="rebirth-cost">Costo: <span id="rebirth-cost">1,000</span> puntos</p>
+            <p class="rebirth-level">Nivel Rebirth: <span id="rebirth-level">0</span></p>
+        </div>
+
+        <p class="reward-info">
+            Recibes <span id="current-reward-amount" class="highlight">+10</span> monedas cada 30 segundos
+        </p>
+        
+        <p class="countdown-display">
+            Siguiente recompensa en: <span id="countdown-timer" class="highlight">30s</span>
+        </p>
+        </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
